@@ -2,7 +2,7 @@
 	Type ( Carriage )
 	InertiaTensor ( Box ( 3.594m 4.431m 22m ) )
 	Size  ( 3.17m 3.87m 24.89m )
-	Mass ( 43.75t ) #(* tara em OM 41t *)
+	PassengerCapacity ( 46 )
 
 Comment( ****************** Coupler Information ******************* )
 	Coupling (
